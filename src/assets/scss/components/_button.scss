@@ -1,0 +1,13 @@
+@use "../variables" as *;
+
+.viewMore {
+  display: inline-block;
+  background-color: $colorOrange;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+  i {
+    margin-left: 8px;
+  }
+}

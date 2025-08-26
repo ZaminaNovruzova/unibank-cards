@@ -1,0 +1,16 @@
+@use "../variables" as *;
+
+.advantage {
+  display: flex;
+  gap: 10px;
+  .advImage {
+    i {
+      color: $colorOrange;
+    }
+  }
+  .advText {
+    font-size: 16px;
+    font-weight: 700;
+    text-align: left;
+  }
+}

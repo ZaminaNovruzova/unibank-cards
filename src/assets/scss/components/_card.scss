@@ -1,0 +1,26 @@
+@use "../variables" as *;
+.cardBox {
+  background-color: $colorGray;
+  padding: 45px 65px;
+  width: 100%;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  .cardImage {
+    width: 315px;
+    height: 50%;
+    box-shadow: 0 8px 30px 10px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  .cardInfo {
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: flex-start;
+    h2 {
+      margin-top: 40px;
+    }
+  }
+}

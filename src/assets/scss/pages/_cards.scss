@@ -1,0 +1,67 @@
+@use "../variables" as *;
+
+.cards {
+  background-color: $colorBlack;
+  color: $colorWhite;
+  padding: 40px 0;
+  .container {
+    .row {
+      flex-direction: column;
+      gap: 30px;
+      h2 {
+        font-weight: 800;
+        font-size: 32px;
+      }
+      .sponsoredCard {
+        display: flex;
+        gap: 18px;
+        width: 100%;
+        background-color: $colorGray;
+        border-radius: 15px;
+        padding: 50px 65px;
+        .cardGif {
+          border-radius: 15px;
+          overflow: hidden;
+          width: 33.33%;
+        }
+        .cardDetails {
+          width: 66.66%;
+          padding-left: 18px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          .detailTitle {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            h3 {
+              font-size: 24px;
+              font-weight: 800;
+            }
+          }
+          .description {
+            font-size: 14px;
+            margin-bottom: 25px;
+          }
+          .advantageList {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            .advantage {
+              width: calc(100% / 3);
+            }
+          }
+        }
+      }
+      .cardList {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        .cardBox {
+          width: calc(50% - 30px);
+        }
+      }
+    }
+  }
+}
